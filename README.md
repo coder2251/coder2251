@@ -14,10 +14,10 @@ These cards automatically update whenever I commit code!
 
 <p align="left">
   <!-- GitHub Streak Stats -->
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=mathlearningoffical&theme=dark&hide_border=true" alt="Ahmad's GitHub Streak" height="180" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=coder2251&theme=dark&hide_border=true" alt="Ahmad's GitHub Streak" height="180" />
   
   <!-- Top Languages / Repo Stats -->
-  <img src="https://github-readme-stats.vercel.app/api?username=mathlearningoffical&show_icons=true&theme=dark&hide_border=true" alt="Ahmad's GitHub Stats" height="180" />
+  <img src="https://github-readme-stats.vercel.app/api?username=coder2251&show_icons=true&theme=dark&hide_border=true" alt="Ahmad's GitHub Stats" height="180" />
 </p>
 
 ---
