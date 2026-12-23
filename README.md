@@ -36,8 +36,7 @@ These cards automatically update whenever I commit code!
 
 ## 🤝 Connect with Me
 
-- **Website:** [mathlearningoffical.github.io](https://mathlearningoffical.github.io)
-- **GitHub:** [@mathlearningoffical](https://github.com/mathlearningoffical)
-- **Email:** [polozaved@gmail.com]
+- **GitHub:** [@coder2251](https://github.com/coder2251)
+- **Email:** [Email](mailto:polozaved@gmail.com)
 
 *Thanks for stopping by! Feel free to explore my repositories or reach out if you want to collaborate.*
